@@ -1,106 +1,148 @@
-<!--
-**KarMint26/KarMint26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<div id="header" align="center">
-  <img src="https://media.giphy.com/media/Y4ak9Ki2GZCbJxAnJD/giphy.gif" >
+<div align="center">
+  <a href="https://kareltrisnantoutomo.my.id" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=110&lines=Hi%2C+I'm+Karel+Trisnanto+Utomo+%F0%9F%91%8B;Full-Stack+Web+%26+Mobile+Developer+%7C+AI%2FML+Enthusiast" alt="Typing SVG" />
+  </a>
 </div>
 
-<br>
+<p align="center">
+  <strong>Building scalable web & mobile products, AI-driven platforms, and resilient Linux infrastructure.</strong>
+</p>
 
-<div id="badges" align="center">
+<div align="center">
+  <a href="https://kareltrisnantoutomo.my.id" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-kareltrisnantoutomo.my.id-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio"/>
+  </a>
   <a href="https://www.linkedin.com/in/karel-trisnanto-utomo-8564ba259/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  &nbsp
   <a href="https://github.com/KarMint26" target="_blank">
-    <img src="https://img.shields.io/badge/Github-black?style=for-the-badge&logo=github&logoColor=white" alt="Github Badge"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  &nbsp
+  <a href="mailto:kareltrisnanto26@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
   <a href="https://www.instagram.com/foxy_foxh/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-orangered?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </div>
 
-<br>
-  
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=KarMint26&style=flat-square&color=blue" alt="komarev"/>  
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=KarMint26&style=for-the-badge&color=0284C7&label=PROFILE+VIEWS" alt="Profile Views"/>
+  <img src="https://img.shields.io/badge/Experience-3%2B_Years-10B981?style=for-the-badge" alt="Experience"/>
+  <img src="https://img.shields.io/badge/Awards-8%2B_National_%26_Intl-F59E0B?style=for-the-badge" alt="Awards"/>
 </div>
 
-<br>
+<br/>
 
-<h1 align="center"> Hi there 👋 </h1>
-<h3 align="center"> I'am Fullstack Web Developer <h3>
-  
+---
+
+## `$ whoami` — System Overview
+
+```json
+{
+  "name": "Karel Trisnanto Utomo",
+  "role": "Full-Stack Web & Mobile Software Developer",
+  "location": "Indonesia",
+  "education": {
+    "degree": "B.A.Sc. in Informatics Engineering",
+    "institution": "Universitas Harkat Negeri (2022 - 2026)",
+    "gpa": "3.99 / 4.00"
+  },
+  "core_focus": [
+    "End-to-End Web & Cross-Platform Mobile Development",
+    "AI, Machine Learning & Computer Vision Integration",
+    "Database Architecture, Linux Server Admin & Proxmox"
+  ],
+  "explore_more": {
+    "experience": "[https://kareltrisnantoutomo.my.id/experience](https://kareltrisnantoutomo.my.id/experience)",
+    "competitions": "[https://kareltrisnantoutomo.my.id/competitions](https://kareltrisnantoutomo.my.id/competitions)",
+    "certifications": "[https://kareltrisnantoutomo.my.id/certifications](https://kareltrisnantoutomo.my.id/certifications)"
+  }
+}
+```
+
+---
+
+## 🛠️ Tech Stack & Infrastructure
+
+### **Frontend & Mobile**
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,sass,bootstrap,html,css&theme=dark" alt="Frontend Stack" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white" alt="shadcn/ui" />
+  <img src="https://img.shields.io/badge/Radix_UI-161618?style=flat-square&logo=radixui&logoColor=white" alt="Radix UI" />
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" alt="jQuery" />
+</p>
+
+### **Backend & Databases**
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,php,python,flask,nodejs,express,mysql,mongodb&theme=dark" alt="Backend Stack" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Livewire-FB70A9?style=flat-square&logo=livewire&logoColor=white" alt="Livewire" />
+  <img src="https://img.shields.io/badge/Oracle_Data_Modeler-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Data Modeler" />
+</p>
+
+### **AI / ML, DevOps & Tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=linux,git,github,bash,bun,pnpm,npm,yarn,figma,vscode,java,cpp&theme=dark" alt="DevOps & Tools" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox" />
+  <img src="https://img.shields.io/badge/Machine_Learning_%26_Deep_Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="ML & DL" />
+  <img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium" />
+</p>
+
+---
+
+## 💼 Experience Highlights
+
+| Role | Organization | Period | Key Impact |
+| :--- | :--- | :--- | :--- |
+| **Fullstack Web Developer** | PT. Indodata Solusi Persada | `Aug 2025 – Jan 2026` | Built end-to-end ISP operational web systems (Laravel, MySQL) & deployed on Linux servers. |
+| **Software Developer** | Community Service (SMK) | `Mar 2024 – Jun 2024` | Designed database & backend for student internship recommendation platform. |
+| **Web & Mobile Developer** | SkillUp | `Nov 2023 – Feb 2024` | Delivered cross-platform web & mobile apps using Next.js, React Native & Tailwind CSS. |
+| **Web Developer** | Universitas Harkat Negeri | `Jul 2023 – Sep 2023` | Engineered responsive frontend interfaces with Vue.js for KEMENDIKBUD-funded project. |
+
+> 🔗 *View full timeline & organizational roles at [kareltrisnantoutomo.my.id/experience](https://kareltrisnantoutomo.my.id/experience)*
+
+---
+
+## 🏆 Selected Honors & Competitions
+
+- 🥇 **1st Place** — *International Innovation Technology Expo (IITE 2026)* — AI-Based Hydrometeorological Disaster Application
+- 🎖️ **Awardee** — *National Student Creativity Program Funding (PKM-GFT 2026)* — Mixed Reality Smart Glasses for Education in 3T Regions
+- 🥇 **1st Place** — *International Innovation Technology Expo (IITE 2025)* — AI-Based Smart Agriculture Application
+- 🥈 **2nd Place** — *IN-FEST Web Dev Competition (2025)* — AI-Based Agricultural Platform
+- 🏅 **Best Spirit Category** — *PNJ & BAKORMA (2024)* — Top award among 600+ teams (Clean Water Innovation Prototype)
+- 🥇 **1st Place** — *IN-FEST Web Dev Competition (2024)* — Web Platform for Vocational High School Students
+- 🎖️ **Awardee** — *National Student Creativity Program Funding (PKM-KC 2023)* — BaikMU-SelfCare Mental Health Application
+- 🥇 **1st Place** — *Informatics Engineering Competition, UNJ (2023)* — Web Development (Mental Health Platform)
+
+> 🔗 *Explore all competitions & certifications at [kareltrisnantoutomo.my.id/competitions](https://kareltrisnantoutomo.my.id/competitions) & [kareltrisnantoutomo.my.id/certifications](https://kareltrisnantoutomo.my.id/certifications)*
+
+---
+
+## 📊 GitHub Analytics
+
 <div align="center">
-  <img src="https://media.giphy.com/media/dWesBcTLavkZuG35MI/giphy.gif" width="600" height="300"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=KarMint26&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
 </div>
 
----
-  
-### :man_technologist: About Me :
-I am a Fullstack Web Developer <img src="https://media.giphy.com/media/3rTUAjzVs1eEtGpkJp/giphy.gif" width="30"> from Indonesia.
-  
-- 🦅: I’m a student majoring in informatics engineering who is very interested in the world of programming.
+<br/>
 
-- :seedling: Exploring Web Developer Technology and Tools.
-
-- :zap: In my free time, I learn about more technology in web development ecosystem.
-
-- :mailbox:How to reach me: [![Linkedin Badge](https://img.shields.io/badge/-karel-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/karel-trisnanto-utomo-8564ba259/)
-  
----
-
-### :hammer_and_wrench: Languages and Tools :
-
-<div>
-  <img src="https://github.com/devicons/devicon/blob/master/icons/cplusplus/cplusplus-original.svg" title="cplusplus" alt="cplusplus" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/bash/bash-original.svg" title="bash" alt="bash" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg"  title="CSS3" alt="CSS" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg" title="tailwindcss" alt="tailwindcss" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/bulma/bulma-plain.svg" title="bulma" alt="bulma" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/composer/composer-original.svg" title="composer" alt="composer" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" alt="Git" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/php/php-original.svg" title="react" alt="php" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" title="react" alt="mysql" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/laravel/laravel-original.svg" title="react" alt="laravel" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/livewire/livewire-original.svg" title="react" alt="livewire" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jquery/jquery-original.svg" title="Jquery" alt="Jquery" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" title="react" alt="Nextjs" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" title="react" alt="react" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/redux/redux-original.svg" title="react" alt="redux" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" title="npm" alt="npm" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original.svg" title="express" alt="express" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/bun/bun-original.svg" title="bun" alt="bun" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/pnpm/pnpm-original.svg" title="pnpm" alt="pnpm" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="vscode" alt="vscode" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/npm/npm-original-wordmark.svg" title="npm" alt="npm" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/linux/linux-original.svg" title="linux" alt="linux" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-original.svg" title="bootstrap" alt="bootstrap" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/sass/sass-original.svg" title="sass" alt="sass" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="java" alt="java" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/intellij/intellij-original.svg" title="intellij" alt="intellij" width="40" height="40"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/yarn/yarn-original.svg" title="intellij" alt="intellij" width="40" height="40"/>&nbsp;
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=KarMint26&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10&include_all_commits=true" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KarMint26&layout=compact&theme=tokyonight&hide_border=true&border_radius=10&langs_count=8" alt="Top Languages" />
 </div>
 
----
-  
-### :fire: My Stats :
+<br/>
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=KarMint26&theme=neon&hide_border=true&border_radius=5)](https://git.io/streak-stats)
-  
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=KarMint26&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KarMint26&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+</div>
